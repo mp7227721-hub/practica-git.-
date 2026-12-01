@@ -1,4 +1,4 @@
-#Mi lista de pendientes
+# Pendientes del proyecto (versión B)
 -Aprender Git
 -Crear mi cuenta de Github
 - Tarea a medias (borrador)
